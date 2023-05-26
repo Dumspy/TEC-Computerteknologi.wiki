@@ -4,11 +4,16 @@
 
 ***
 
+1.
+<img width="1062" alt="Screenshot 2023-05-26 at 10 48 39" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/383a6f56-989c-4b8f-a167-aa38059edd23">
+
+***
+
+
 2. Navngiv din vm noget du kan identificere den med.
 3. Vælg den mappe hvor vm'en skal gemmes på din disk.
 4. Vælg den iso fil der skal installeres på maskinen.
-
-<img width="1062" alt="2 ISO + Naming" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/814607af-621f-4abf-8160-2f9750eb5d46">
+<img width="1062" alt="2 ISO + Naming" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/ec411dfe-c91b-44b0-b185-679daa4b07db">
 
 ***
 
