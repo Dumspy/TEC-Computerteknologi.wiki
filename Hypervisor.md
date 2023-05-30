@@ -15,4 +15,10 @@
 1. Vælg den ønskede Ubuntu-version (Desktop/Server) og klik på "Get Ubuntu".
 1. Scroll ned og vælg den ønskede Ubuntu-version (f.eks. Ubuntu 22.04.02 LTS) og klik på "Download".
 
-## 3. Oprettelse af en vm i VirtualBox
+## 3. Oprettelse af en vm i VirtualB
+<img width="1213" alt="Screenshot 2023-05-30 at 08 26 41" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/8c05e762-6ce7-4964-9685-9633471c70f3">
+<img width="1062" alt="Screenshot 2023-05-30 at 08 27 06" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/9a632711-ed72-4f48-a38e-7cb9907c9a59">
+<img width="1062" alt="Screenshot 2023-05-30 at 08 27 16" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/a26327e0-2119-479f-9e12-e2b33f1fb4d3">
+<img width="1062" alt="Screenshot 2023-05-30 at 08 27 21" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/dd31a98a-608e-46f4-9557-209a0127c274">
+<img width="1062" alt="Screenshot 2023-05-30 at 08 27 24" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/fea651b2-e8ec-4964-a554-9c7da64afcf7">
+ox
