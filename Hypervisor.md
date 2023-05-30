@@ -23,5 +23,5 @@
 <img width="1062" alt="Screenshot 2023-05-30 at 08 27 24" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/fea651b2-e8ec-4964-a554-9c7da64afcf7">
 ox
 
-## 4. Linux host system og skal teste jeres app i Windows
+## 4. Linux host system og skal teste app på Windows
 Hvis behovet for at teste ens application på en windows maskine ville guide herover stadige kunne bruges. Ubuntu iso filen ville bare skulle erstattes med en Windows iso
