@@ -21,7 +21,7 @@
 <img width="1062" alt="Screenshot 2023-05-30 at 08 27 16" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/a26327e0-2119-479f-9e12-e2b33f1fb4d3">
 <img width="1062" alt="Screenshot 2023-05-30 at 08 27 21" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/dd31a98a-608e-46f4-9557-209a0127c274">
 <img width="1062" alt="Screenshot 2023-05-30 at 08 27 24" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/fea651b2-e8ec-4964-a554-9c7da64afcf7">
-ox
+
 
 ## 4. Linux host system og skal teste app på Windows
 Hvis behovet for at teste ens application på en Windows maskine opstår ville guiden herover stadige kunne bruges Ubuntu iso filen ville bare skulle erstattes med en Windows iso fil
