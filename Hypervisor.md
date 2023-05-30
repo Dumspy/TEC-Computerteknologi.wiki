@@ -24,4 +24,4 @@
 ox
 
 ## 4. Linux host system og skal teste app på Windows
-Hvis behovet for at teste ens application på en windows maskine ville guide herover stadige kunne bruges. Ubuntu iso filen ville bare skulle erstattes med en Windows iso
+Hvis behovet for at teste ens application på en Windows maskine opstår ville guiden herover stadige kunne bruges Ubuntu iso filen ville bare skulle erstattes med en Windows iso fil
