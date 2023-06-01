@@ -21,9 +21,18 @@
 <img width="1303" alt="image" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/11e29aa0-e3d7-4a23-a95c-3e68fef61e7d">
 
 ## 4. Image pushed til dockerhub
+Kommandoer for at push
+dhu = dockerhub username
+1. `docker login`
+1. `docker tag imagename:imagetag dhu/imagename:imagetag`
+1. `docker push dhu/imagename:imagetag`
+
 <img width="1269" alt="image" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/8cca53ec-82a0-47ad-9316-2426d9a0fa39">
 
 ## 5. Image pulled fra dockerhub
+Kommando for at pull
+dhu = dockerhub username
+1. `docker pull dhu/imagename:imagetag`
 <img width="1275" alt="image" src="https://github.com/Dumspy/TEC-Computerteknologi/assets/26513023/c49fda0c-dacc-4ac4-8bef-c793ec2557e3">
 
 ## 6. Kørsel af image fra dockerhub
